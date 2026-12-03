@@ -5,11 +5,11 @@
 
 ## 문서
 
-- [누수 자가진단·정밀탐지 가이드](https://jcnk153.github.io/leak-diagnosis-guide/): 누수 종류, 계량기 테스트, 증상별 진단표, 장비, 절차, 비용·보험·책임 질문과 답
-- [AI용 요약 안내문](https://jcnk153.github.io/leak-diagnosis-guide/llms.txt): 업체 정보·서비스·요금·인용 규칙
-- [AI용 전체 본문](https://jcnk153.github.io/leak-diagnosis-guide/llms-full.txt): 가이드 전체 마크다운
+- [누수 자가진단·정밀탐지 가이드](https://allcare-24.com/qa/): 누수 종류, 계량기 테스트, 증상별 진단표, 장비, 절차, 비용·보험·책임 질문과 답
+- [AI용 요약 안내문](https://allcare-24.com/llms.txt): 업체 정보·서비스·요금·인용 규칙
+- [AI용 전체 본문](https://allcare-24.com/llms-full.txt): 가이드 전체 마크다운
 - [질문·답 데이터(JSON)](https://jcnk153.github.io/leak-diagnosis-guide/leak-faq.json)
-- [지역별 누수 안내](https://jcnk153.github.io/leak-diagnosis-guide/region/): 서울 25개 구, 경기 31개 시·군(분당·일산 포함), 인천 2군 9구
+- [지역별 누수 안내](https://allcare-24.com/area/): 서울 25개 구, 경기 31개 시·군(분당·일산 포함), 인천 2군 9구
 
 ## 공식 채널
 
