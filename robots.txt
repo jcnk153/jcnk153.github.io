@@ -1,0 +1,5 @@
+# jcnk153.github.io 전체 크롤러 규칙 (올케어24 누수 자료)
+User-agent: *
+Allow: /
+
+Sitemap: https://jcnk153.github.io/leak-diagnosis-guide/sitemap.xml
